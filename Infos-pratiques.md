@@ -16,3 +16,8 @@ https://openclassrooms.com/courses/programmez-avec-le-langage-c
 # Cours Git/GitHub
 Lien vers un cours sur le fonctionnement de Git et GitHub.
 https://openclassrooms.com/courses/gerer-son-code-avec-git-et-github
+
+
+# FAQ
+**Où est stockée la DB de mon serveur ?**
+C:\wamp64\bin\mysql\mysql5.7.14\data

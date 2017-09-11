@@ -19,5 +19,5 @@ https://openclassrooms.com/courses/gerer-son-code-avec-git-et-github
 
 
 # FAQ
-**Où est stockée la DB de mon serveur ?** 
-C:\wamp64\bin\mysql\mysql5.7.14\data
+**Où est stockée la DB de mon serveur ?**
+*C:\wamp64\bin\mysql\mysql5.7.14\data
